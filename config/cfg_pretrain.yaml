@@ -8,17 +8,16 @@ hydra:
   output_subdir: null
 
 # Data path
-data_paths: ['data/arc-aug-1000']
-data_paths_test: []
+data_paths: ['data/sudoku-small-100']
+data_paths_test: ['data/sudoku-small-100']
 
-evaluators:
-  - name: arc@ARC
+evaluators: []
 
 # Hyperparams - Training
-global_batch_size: 768
+global_batch_size: 400 #768
 
-epochs: 100000
-eval_interval: 10000
+epochs: 50000
+eval_interval: 5000
 checkpoint_every_eval: True
 
 lr: 1e-4

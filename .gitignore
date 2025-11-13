@@ -1,0 +1,6 @@
+**/.venv
+**/wandb
+**/data
+__pycache__/
+**/outputs
+**/checkpoints
